@@ -1,6 +1,225 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stage Keys Live: legal</title>
-<meta http-equiv="refresh" content="0; url=privacidad/">
-<style>body{background:#0B0D14;color:#F2F4FA;font:17px system-ui,sans-serif;padding:40px 16px}a{color:#B3A3F8}</style>
-</head><body><p><a href="privacidad/">Política de tratamiento de datos de Stage Keys Live</a></p><p><a href="terminos/">Términos del Servicio de Stage Keys Live</a></p></body></html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage Keys Live: teclados en vivo para Android</title>
+<meta name="description" content="Stage Keys Live convierte tu teléfono o tablet Android en un rack de teclados para tocar en vivo: conciertos, patches sin cortes, PADs continuos, efectos por canal y controladores MIDI.">
+<meta property="og:title" content="Stage Keys Live">
+<meta property="og:description" content="Tu rack de teclados en vivo, en Android. Empezá gratis.">
+<meta property="og:image" content="https://tutelopez.github.io/stagekeyslive-legal/img/compartir.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B0D14">
+<link rel="icon" type="image/png" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0B0D14;--panel:#12151F;--line:#222840;
+  --text:#F2F4FA;--text2:#8D93AD;--text3:#5B6178;
+  --accent:#7C5CFF;--lav:#B3A3F8;--ok:#3DDC84;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text2);font:17px/1.6 Outfit,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--lav)}
+h1,h2,h3{color:var(--text);line-height:1.15;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(11,13,20,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:12px;height:60px}
+header.top img{width:32px;height:32px;border-radius:8px}
+header.top strong{color:var(--text);font-weight:700;font-size:1.05rem}
+header.top nav{margin-left:auto;display:flex;gap:20px;font-size:.95rem}
+header.top nav a{color:var(--text2);text-decoration:none}
+header.top nav a:hover{color:var(--text)}
+.hero{padding:72px 0 48px;text-align:center;background:radial-gradient(ellipse 70% 60% at 50% 0%,rgba(124,92,255,.22),transparent 70%)}
+.hero img.icon{width:96px;height:96px;border-radius:22px;border:1px solid var(--line)}
+.badge{display:inline-block;margin:20px 0 14px;padding:4px 12px;border-radius:999px;border:1px solid rgba(124,92,255,.5);color:var(--lav);font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:800;letter-spacing:-.02em}
+.hero p.lead{max-width:640px;margin:16px auto 0;font-size:1.15rem}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;font-size:1rem}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{filter:brightness(1.1)}
+.btn.ghost{border:1px solid var(--line);color:var(--text);background:var(--panel)}
+.btn.ghost:hover{border-color:var(--lav)}
+.btn.soon{border:1px dashed rgba(124,92,255,.6);color:var(--lav);cursor:default}
+.hero figure{margin:48px auto 0;max-width:960px}
+.shot{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:var(--panel)}
+section{padding:64px 0}
+section h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:700;text-align:center}
+section p.sub{text-align:center;max-width:620px;margin:10px auto 0}
+.features{display:grid;gap:40px;margin-top:44px}
+.feature{display:grid;grid-template-columns:1fr;gap:18px;align-items:center}
+.feature h3{font-size:1.4rem;font-weight:700;margin-bottom:6px}
+.feature p{margin:0}
+@media (min-width:820px){
+  .feature{grid-template-columns:1.35fr 1fr;gap:36px}
+  .feature:nth-child(even) .media{order:2}
+}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:36px}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.chip strong{display:block;color:var(--text);font-weight:600;margin-bottom:4px}
+.chip span{font-size:.95rem}
+.plans{margin-top:36px;overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+thead th{color:var(--text);font-weight:700;font-size:1.05rem}
+thead th.pro{color:var(--lav)}
+td:first-child{color:var(--text)}
+td.pro{color:var(--text)}
+.note{text-align:center;font-size:.95rem;margin-top:16px;color:var(--text3)}
+.community{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:40px 24px;text-align:center}
+.community p{max-width:560px;margin:10px auto 0}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:.92rem;color:var(--text3)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+footer a{color:var(--text2)}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-left:auto}
+@media (max-width:560px){header.top nav{display:none}footer .links{margin-left:0}th,td{padding:12px 10px;font-size:.92rem}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <img src="img/icono.png" alt="" width="32" height="32">
+    <strong>Stage Keys Live</strong>
+    <nav aria-label="Secciones">
+      <a href="#funciones">Funciones</a>
+      <a href="#planes">Free y Pro</a>
+      <a href="#comunidad">Comunidad</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <img class="icon" src="img/icono.png" alt="Ícono de Stage Keys Live" width="96" height="96">
+      <div><span class="badge">Beta · Próximamente en Google Play</span></div>
+      <h1>Stage Keys Live</h1>
+      <p class="lead">Tu rack de teclados para tocar en vivo, en el teléfono o la tablet Android. Conectá tu teclado MIDI, armá tus conciertos y cambiá de sonido sin cortes en el medio de la canción.</p>
+      <div class="ctas">
+        <span class="btn soon">Próximamente en Google Play</span>
+        <a class="btn ghost" href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">Sumate a la comunidad en Telegram</a>
+      </div>
+      <figure>
+        <img class="shot" src="img/01-patches.webp" width="1200" height="540" alt="Mezclador de Stage Keys Live en un teléfono: cuatro canales con faders, Click y Master">
+      </figure>
+    </div>
+  </div>
+
+  <section id="funciones">
+    <div class="wrap">
+      <h2>Pensada para el escenario</h2>
+      <p class="sub">Para tecladistas de iglesia, bandas y escenario que quieren dejar la laptop en casa.</p>
+
+      <div class="features">
+        <div class="feature">
+          <div class="media"><img class="shot" src="img/01-patches-tablet.webp" width="1200" height="716" loading="lazy" alt="Stage Keys Live en una tablet: patch Oceans con canales de piano, pad, guitarra y piano eléctrico"></div>
+          <div>
+            <h3>Cambiá de patch sin cortes</h3>
+            <p>Cada canción tiene sus sonidos listos. Al pasar al siguiente patch, el sonido anterior termina de forma natural mientras entra el nuevo, aun con el pedal de sustain apretado.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="media"><img class="shot" src="img/02-show.webp" width="1200" height="540" loading="lazy" alt="Lista de canciones del concierto con tono y tempo"></div>
+          <div>
+            <h3>Tu show, canción por canción</h3>
+            <p>Armá conciertos con set list, tono, tempo y notas por canción. Saltá a cualquier tema en un toque y usá el modo Interpretación con bloqueo para no tocar nada por error.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="media"><img class="shot" src="img/04-zonas.webp" width="1200" height="540" loading="lazy" alt="Editor de zonas del teclado con capas de piano y pad"></div>
+          <div>
+            <h3>Capas y zonas en el teclado</h3>
+            <p>Hasta 16 canales con tus propios SoundFonts (.sf2). Dividí el teclado en zonas o apilá capas, como en un teclado de escenario.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="media"><img class="shot" src="img/06-pads.webp" width="1200" height="540" loading="lazy" alt="Mezclador con la fila de PADs continuos y las 12 tonalidades"></div>
+          <div>
+            <h3>PADs que llenan el escenario</h3>
+            <p>Fondos continuos en las 12 tonalidades para transiciones y momentos de oración: Warm, Worship, Shimmer y más, con su propio volumen.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="media"><img class="shot" src="img/05-efectos.webp" width="1200" height="540" loading="lazy" alt="Configuración de canal con reverb, chorus, filtro, EQ y compresor"></div>
+          <div>
+            <h3>Efectos por canal</h3>
+            <p>Reverb, chorus y filtro en cada canal. Con Pro sumás EQ, compresor y delay a tempo.</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="media"><img class="shot" src="img/03-compartir.webp" width="1200" height="540" loading="lazy" alt="Diálogo para exportar un concierto"></div>
+          <div>
+            <h3>Compartí tus conciertos</h3>
+            <p>Exportá e importá conciertos y patches en un archivo, con o sin los SoundFonts, para pasárselos a otro tecladista del equipo.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="chips">
+        <div class="chip"><strong>MIDI por USB y Bluetooth</strong><span>Teclados y controladores, con aprendizaje MIDI para faders y botones.</span></div>
+        <div class="chip"><strong>Suena con la pantalla apagada</strong><span>El audio sigue aunque abras tus partituras en otra app.</span></div>
+        <div class="chip"><strong>Metrónomo y tap tempo</strong><span>Click con su propio fader, al tempo de cada canción.</span></div>
+        <div class="chip"><strong>PANIC siempre a mano</strong><span>Corta cualquier nota trabada al instante.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="planes">
+    <div class="wrap">
+      <h2>Empezá gratis</h2>
+      <p class="sub">Pro es un pago único de USD 9,99, sin suscripción. Si alguna vez volvés a Free, no se borra nada.</p>
+      <div class="plans">
+        <table>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">Free</th><th scope="col" class="pro">Pro</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Conciertos</td><td>3</td><td class="pro">Ilimitados</td></tr>
+            <tr><td>Patches por concierto</td><td>5</td><td class="pro">Ilimitados</td></tr>
+            <tr><td>Canales por concierto</td><td>5</td><td class="pro">16</td></tr>
+            <tr><td>PADs continuos</td><td>Warm, Worship y Shimmer</td><td class="pro">Los 9, con SKL Drone</td></tr>
+            <tr><td>EQ, compresor y delay por canal</td><td>No</td><td class="pro">Sí</td></tr>
+            <tr><td>Canales vinculados entre patches</td><td>No</td><td class="pro">Sí</td></tr>
+            <tr><td>Respaldo</td><td>En el teléfono</td><td class="pro">En el teléfono y en Google Drive</td></tr>
+            <tr><td>Precio</td><td>Gratis</td><td class="pro">USD 9,99, pago único</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">La compra se hace dentro de la app con Google Play.</p>
+    </div>
+  </section>
+
+  <section id="comunidad">
+    <div class="wrap">
+      <div class="community">
+        <h2>Comunidad en Telegram</h2>
+        <p>Un grupo para tecladistas que usan o quieren probar Stage Keys Live: configuraciones, controladores, SoundFonts, novedades de la beta y contacto directo para soporte.</p>
+        <div class="ctas">
+          <a class="btn primary" href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">Unirme al grupo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Stage Keys Live · Hecho en Argentina por Mateo López</span>
+    <div class="links">
+      <a href="privacidad/">Política de privacidad</a>
+      <a href="privacidad/#borrar-cuenta">Borrar tu cuenta</a>
+      <a href="terminos/">Términos del Servicio</a>
+      <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">Soporte</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
