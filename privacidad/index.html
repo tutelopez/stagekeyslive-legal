@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de datos de Stage Keys Live</title>
+<meta name="description" content="Qué datos usa la app Stage Keys Live para Android, para qué y cómo se guardan.">
+<style>
+:root{color-scheme:dark}
+body{margin:0;background:#0B0D14;color:#C9CDDC;font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 16px 64px}
+h1{color:#F2F4FA;font-size:2rem;line-height:1.2;margin:0 0 24px}
+h2{color:#F2F4FA;font-size:1.3rem;margin:36px 0 8px}
+a{color:#B3A3F8} strong{color:#F2F4FA}
+code{background:#12151F;border:1px solid #222840;border-radius:4px;padding:1px 5px;font-size:.9em}
+li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Política de tratamiento de datos de Stage Keys Live</h1>
+<p><strong>Última actualización:</strong> 26 de noviembre de 2026</p>
+            <p>Esta política aplica a la aplicación <strong>Stage Keys Live</strong> para Android (paquete <code>com.tutelopezmusic.stagekeyslive</code>), desarrollada por Mateo López (TuteLopez Music).</p>
+
+            <h2>1. Resumen</h2>
+            <ul>
+                <li>Tus conciertos, patches y archivos SF2 se guardan <strong>en tu teléfono</strong>.</li>
+                <li>Si iniciás sesión con Google y activás el respaldo, se copian <strong>a tu propio Google Drive</strong>. Nosotros no tenemos acceso a esos archivos.</li>
+                <li>No vendemos datos, no mostramos publicidad y la app no usa el ID de publicidad de Android.</li>
+            </ul>
+
+            <h2>2. Datos que se guardan en tu dispositivo</h2>
+            <ul>
+                <li>Conciertos, patches, mezclas, mapeos MIDI, ajustes de audio y copias de seguridad locales.</li>
+                <li>Los archivos SoundFont (.sf2) que importás.</li>
+                <li>El nombre y tipo de los controladores MIDI e interfaces de audio que conectás, solo para recordar su configuración.</li>
+            </ul>
+            <p>Estos datos no salen del teléfono salvo que vos los exportes, compartas o respaldes.</p>
+
+            <h2>3. Inicio de sesión con Google (opcional)</h2>
+            <p>Si iniciás sesión, usamos Firebase Authentication de Google para obtener tu nombre, correo y foto de perfil. Se usan para mostrar tu nombre en la app y para el respaldo en Drive.</p>
+
+            <h2>4. Respaldo en Google Drive (opcional)</h2>
+            <p>La app usa el permiso <code>drive.file</code>: solo puede ver y modificar los archivos que ella misma creó en tu Drive (tus conciertos, configuración y SF2 respaldados). No puede leer el resto de tu Drive. Podés borrar esos archivos desde Drive cuando quieras.</p>
+
+            <h2>5. Diagnóstico y estadísticas de uso</h2>
+            <ul>
+                <li><strong>Firebase Crashlytics</strong>: si la app se cierra por un error, envía un informe técnico (modelo de teléfono, versión de Android, versión de la app y el error). No incluye tus conciertos ni tus archivos.</li>
+                <li><strong>Google Analytics para Firebase</strong>: estadísticas anónimas de uso (por ejemplo, cuántas personas abren la app y qué pantallas usan) para mejorarla.</li>
+                <li>Crashlytics y Analytics usan un identificador de instalación de Firebase, que no es el ID de publicidad y no se usa para anuncios. La recolección del ID de publicidad está desactivada en la app.</li>
+                <li><strong>Soporte</strong>: cuando tocás "Soporte" en la app, podés enviar un informe de diagnóstico por Telegram. Solo se envía si vos lo mandás.</li>
+            </ul>
+
+            <h2>6. Compras</h2>
+            <p><strong>Stage Keys Live Pro</strong> es una compra única dentro de la app, procesada por <strong>Google Play</strong> (Google Play Billing). No recibimos ni guardamos los datos de tu tarjeta ni de tu medio de pago. La app solo recibe la confirmación de la compra y guarda en tu teléfono que tenés Pro, para activar sus funciones también sin conexión.</p>
+
+            <h2>7. Permisos de Android</h2>
+            <ul>
+                <li><strong>Internet y estado de red</strong>: inicio de sesión, respaldo en Drive y diagnóstico.</li>
+                <li><strong>Servicio en primer plano y notificaciones</strong>: para que el sonido siga funcionando con la pantalla apagada o la app en segundo plano.</li>
+                <li><strong>USB y MIDI</strong>: para conectar teclados, controladores e interfaces de audio.</li>
+            </ul>
+            <p>La app no usa el micrófono, la cámara, tus contactos ni tu ubicación.</p>
+
+            <h2>8. Con quién se comparten datos</h2>
+            <p>Con Google, como proveedor de los servicios mencionados (Firebase, Drive, Play), y con <strong>Telegram</strong> solo cuando vos nos escribís por ahí o nos mandás un informe de soporte. No se venden ni se comparten con otros terceros.</p>
+
+            <h2 id="borrar-cuenta">9. Cómo borrar tu cuenta y tus datos</h2>
+            <p>Para pedir que borremos tu cuenta de Stage Keys Live y los datos asociados:</p>
+            <ol>
+                <li>Escribinos por la <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">comunidad de Telegram</a>, con el asunto "Borrar mi cuenta de Stage Keys Live".</li>
+                <li>Indicá el correo de Google con el que iniciaste sesión en la app.</li>
+                <li>Te confirmamos cuando esté hecho, en un plazo máximo de 30 días.</li>
+            </ol>
+            <p><strong>Qué se borra:</strong> tu cuenta de Firebase Authentication (nombre, correo, foto e identificador de usuario) y los informes de diagnóstico asociados que se puedan identificar.</p>
+            <p><strong>Qué borrás vos:</strong></p>
+            <ul>
+                <li>Los datos locales (conciertos, patches y SF2): se borran al desinstalar la app o desde Ajustes de Android → Apps → Stage Keys Live → Almacenamiento.</li>
+                <li>Los respaldos en Google Drive: son archivos tuyos y se borran desde tu Drive.</li>
+                <li>La compra de Pro queda registrada en tu cuenta de Google Play, que es de Google.</li>
+            </ul>
+
+            <h2>10. Menores</h2>
+            <p>La app no está dirigida a menores de 13 años y no recopila datos de ellos a sabiendas.</p>
+
+            <h2>11. Tus derechos</h2>
+            <p>Podés pedir acceso, corrección o borrado de tus datos personales, según la ley de tu país (por ejemplo, la Ley 25.326 de Argentina, la Ley 1581 de Colombia o el RGPD europeo). Contacto: <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">comunidad de Telegram</a>.</p>
+
+            <h2>12. Cambios</h2>
+            <p>Si esta política cambia, actualizamos la fecha de arriba y lo avisamos en la comunidad de Telegram.</p>
+</main>
+</body>
+</html>
