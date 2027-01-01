@@ -18,88 +18,97 @@ li{margin:4px 0}
 </head>
 <body>
 <main>
+<p><strong>Español</strong> · <a href="en/">English</a> · <a href="pt/">Português</a></p>
 <h1>Política de tratamiento de datos de Stage Keys Live</h1>
-<p><strong>Última actualización:</strong> 26 de diciembre de 2026</p>
-            <p>Esta política aplica a la aplicación <strong>Stage Keys Live</strong> para Android (paquete <code>com.tutelopezmusic.stagekeyslive</code>), desarrollada por Mateo López (TuteLopez Music).</p>
-
-            <h2>1. Resumen</h2>
-            <ul>
-                <li>Tus conciertos, patches y archivos SF2 se guardan <strong>en tu teléfono</strong>.</li>
-                <li>Si iniciás sesión con Google y activás el respaldo, se copian <strong>a tu propio Google Drive</strong>. Nosotros no tenemos acceso a esos archivos.</li>
-                <li>No vendemos datos, no mostramos publicidad y la app no usa el ID de publicidad de Android.</li>
-            </ul>
-
-            <h2>2. Datos que se guardan en tu dispositivo</h2>
-            <ul>
-                <li>Conciertos, patches, mezclas, mapeos MIDI, ajustes de audio y copias de seguridad locales.</li>
-                <li>Los sonidos (SoundFonts y otros formatos), pistas de audio, partituras y kits de batería que importás, los ritmos que grabás y tus grabaciones.</li>
-                <li>El nombre y tipo de los controladores MIDI e interfaces de audio que conectás, solo para recordar su configuración.</li>
-            </ul>
-            <p>Estos datos no salen del teléfono salvo que vos los exportes, compartas o respaldes, o que tengas activada la copia de seguridad de Android, que puede guardar datos de la app en tu cuenta de Google. Esa copia se maneja desde los ajustes de tu teléfono.</p>
-
-            <h2>3. Inicio de sesión con Google (opcional)</h2>
-            <p>Si iniciás sesión, usamos Firebase Authentication de Google para obtener tu nombre, correo y foto de perfil. Se usan para mostrar tu nombre en la app y para el respaldo en Drive.</p>
-
-            <h2>4. Respaldo en Google Drive (opcional)</h2>
-            <p>La app usa el permiso <code>drive.file</code>: solo puede ver y modificar los archivos que ella misma creó en tu Drive (tus conciertos, configuración y SF2 respaldados). No puede leer el resto de tu Drive. Podés borrar esos archivos desde Drive cuando quieras.</p>
-
-            <h2>5. Diagnóstico y estadísticas de uso</h2>
-            <ul>
-                <li><strong>Firebase Crashlytics</strong>: si la app se cierra por un error, envía un informe técnico (modelo de teléfono, versión de Android, versión de la app y el error). No incluye tus conciertos ni tus archivos.</li>
-                <li><strong>Google Analytics para Firebase</strong>: estadísticas anónimas de uso (por ejemplo, cuántas personas abren la app y qué pantallas usan) para mejorarla.</li>
-                <li>Crashlytics y Analytics usan un identificador de instalación de Firebase, que no es el ID de publicidad y no se usa para anuncios. La recolección del ID de publicidad está desactivada en la app.</li>
-                <li><strong>Soporte</strong>: cuando tocás "Soporte" en la app, podés enviar un informe de diagnóstico por Telegram. Solo se envía si vos lo mandás.</li>
-            </ul>
-
-            <h2 id="biblioteca">6. Biblioteca de sonidos en la nube (opcional)</h2>
-            <p>Si abrís la biblioteca o bajás sonidos, la app se conecta a nuestro servidor, alojado en <strong>Cloudflare</strong>. Para entregar los sonidos y evitar abusos, el servidor recibe:</p>
-            <ul>
-                <li>Tu dirección IP y un identificador al azar que la app crea al instalarse. No es el ID de publicidad y no está unido a tu nombre ni a tu correo.</li>
-                <li>Una comprobación de <strong>Google Play Integrity</strong>, que confirma que la app y el dispositivo son auténticos.</li>
-                <li>Si tenés Pro, el comprobante de compra de Google Play, para verificarlo con Google.</li>
-            </ul>
-            <p>Con esos datos llevamos contadores diarios de uso, que se borran a los pocos días. No sabemos qué tocás ni recibimos tus conciertos.</p>
-            <p>Si usás la detección de secciones por la voz guía, la app baja una sola vez un archivo de reconocimiento de voz desde el sitio de Vosk (alphacephei.com), que recibe tu dirección IP como en cualquier descarga. El audio se analiza en tu teléfono y no se envía a ningún lado.</p>
-
-            <h2>7. Compras</h2>
-            <p><strong>Stage Keys Live Pro</strong> es una compra única dentro de la app, procesada por <strong>Google Play</strong> (Google Play Billing). No recibimos ni guardamos los datos de tu tarjeta ni de tu medio de pago. La app solo recibe la confirmación de la compra y guarda en tu teléfono que tenés Pro, para activar sus funciones también sin conexión. Si usás la biblioteca en la nube, el comprobante se verifica como se explica en el punto 6.</p>
-
-            <h2 id="permisos">8. Permisos de Android</h2>
-            <ul>
-                <li><strong>Internet y estado de red</strong>: inicio de sesión, respaldo en Drive, biblioteca de sonidos y diagnóstico.</li>
-                <li><strong>Servicio en primer plano y notificaciones</strong>: para que el sonido siga funcionando con la pantalla apagada o la app en segundo plano.</li>
-                <li><strong>USB y MIDI</strong>: para conectar teclados, controladores e interfaces de audio.</li>
-                <li><strong>Bluetooth (dispositivos cercanos)</strong>: solo para buscar y conectar teclados MIDI por Bluetooth, cuando vos lo pedís. La app recuerda en tu teléfono el teclado que conectaste, para volver a conectarlo.</li>
-                <li><strong>Ubicación, solo en Android 11 o anterior</strong>: esas versiones de Android exigen este permiso para buscar dispositivos Bluetooth. La app no obtiene, guarda ni envía tu ubicación. En Android 12 o superior no lo pide.</li>
-            </ul>
-            <p>La app no usa el micrófono, la cámara ni tus contactos, y no obtiene tu ubicación.</p>
-
-            <h2>9. Con quién se comparten datos</h2>
-            <p>Con Google, como proveedor de los servicios mencionados (Firebase, Drive, Play), con <strong>Cloudflare</strong>, que aloja la biblioteca de sonidos, y con <strong>Telegram</strong> solo cuando vos nos escribís por ahí o nos mandás un informe de soporte. No se venden ni se comparten con otros terceros.</p>
-
-            <h2 id="borrar-cuenta">10. Cómo borrar tu cuenta y tus datos</h2>
-            <p>Para pedir que borremos tu cuenta de Stage Keys Live y los datos asociados:</p>
-            <ol>
-                <li>Escribinos por la <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">comunidad de Telegram</a>, con el asunto "Borrar mi cuenta de Stage Keys Live".</li>
-                <li>Indicá el correo de Google con el que iniciaste sesión en la app.</li>
-                <li>Te confirmamos cuando esté hecho, en un plazo máximo de 30 días.</li>
-            </ol>
-            <p><strong>Qué se borra:</strong> tu cuenta de Firebase Authentication (nombre, correo, foto e identificador de usuario) y los informes de diagnóstico asociados que se puedan identificar.</p>
-            <p><strong>Qué borrás vos:</strong></p>
-            <ul>
-                <li>Los datos locales (conciertos, patches y SF2): se borran al desinstalar la app o desde Ajustes de Android → Apps → Stage Keys Live → Almacenamiento.</li>
-                <li>Los respaldos en Google Drive: son archivos tuyos y se borran desde tu Drive.</li>
-                <li>La compra de Pro queda registrada en tu cuenta de Google Play, que es de Google.</li>
-            </ul>
-
-            <h2>11. Menores</h2>
-            <p>La app no está dirigida a menores de 13 años y no recopila datos de ellos a sabiendas.</p>
-
-            <h2>12. Tus derechos</h2>
-            <p>Podés pedir acceso, corrección o borrado de tus datos personales, según la ley de tu país (por ejemplo, la Ley 25.326 de Argentina, la Ley 1581 de Colombia o el RGPD europeo). Contacto: <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">comunidad de Telegram</a>.</p>
-
-            <h2>13. Cambios</h2>
-            <p>Si esta política cambia, actualizamos la fecha de arriba y lo avisamos en la comunidad de Telegram.</p>
+<p><strong>Última actualización:</strong> 1 de enero de 2027</p>
+<p>Esta política aplica a la aplicación <strong>Stage Keys Live</strong> para Android (paquete <code>com.tutelopezmusic.stagekeyslive</code>), desarrollada por Mateo López (TuteLopez Music).</p>
+<h2>1. Resumen</h2>
+<ul>
+<li>Tus conciertos, patches y archivos SF2 se guardan <strong>en tu teléfono</strong>.</li>
+<li>Si iniciás sesión con Google y activás el respaldo, se copian <strong>a tu propio Google Drive</strong>. Nosotros no tenemos acceso a esos archivos.</li>
+<li>Si compartís un concierto con un enlace, una copia <strong>sin sonidos, letras, partituras ni pistas</strong> queda en nuestro servidor durante 30 días.</li>
+<li>Si probás Pro gratis, guardamos códigos irreversibles creados a partir de tu cuenta de Google y de tu equipo, para que la prueba se use una sola vez.</li>
+<li>No vendemos datos, no mostramos publicidad y la app no usa el ID de publicidad de Android.</li>
+</ul>
+<h2>2. Datos que se guardan en tu dispositivo</h2>
+<ul>
+<li>Conciertos, patches, mezclas, mapeos MIDI, ajustes de audio y copias de seguridad locales.</li>
+<li>Los sonidos (SoundFonts y otros formatos), pistas de audio, letras, partituras y kits de batería que importás o escribís, los ritmos que grabás y tus grabaciones.</li>
+<li>El nombre y tipo de los controladores MIDI e interfaces de audio que conectás, solo para recordar su configuración.</li>
+</ul>
+<p>Estos datos no salen del teléfono salvo que vos los exportes, compartas o respaldes, o que tengas activada la copia de seguridad de Android, que puede guardar datos de la app en tu cuenta de Google. Esa copia se maneja desde los ajustes de tu teléfono.</p>
+<h2>3. Inicio de sesión con Google (opcional)</h2>
+<p>Si iniciás sesión, usamos Firebase Authentication de Google para obtener tu nombre, correo y foto de perfil. Se usan para mostrar tu nombre en la app y para el respaldo en Drive.</p>
+<h2>4. Respaldo en Google Drive (opcional)</h2>
+<p>La app usa el permiso <code>drive.file</code>: solo puede ver y modificar los archivos que ella misma creó en tu Drive (tus conciertos, configuración, SF2, letras, partituras, kits de batería y ritmos respaldados). No puede leer el resto de tu Drive. Podés borrar esos archivos desde Drive cuando quieras.</p>
+<h2>5. Diagnóstico y estadísticas de uso</h2>
+<ul>
+<li><strong>Firebase Crashlytics</strong>: si la app se cierra por un error, envía un informe técnico (modelo de teléfono, versión de Android, versión de la app y el error). No incluye tus conciertos ni tus archivos.</li>
+<li><strong>Google Analytics para Firebase</strong>: estadísticas de uso sin tu nombre ni tu correo (por ejemplo, cuántas personas abren la app y qué pantallas usan) para mejorarla.</li>
+<li>Crashlytics y Analytics usan un identificador de instalación de Firebase, que no es el ID de publicidad y no se usa para anuncios. La recolección del ID de publicidad está desactivada en la app.</li>
+<li><strong>Soporte</strong>: cuando tocás "Soporte" en la app, podés enviar un informe de diagnóstico por Telegram. Solo se envía si vos lo mandás.</li>
+</ul>
+<h2 id="biblioteca">6. Biblioteca de sonidos en la nube (opcional)</h2>
+<p>Si abrís la biblioteca o bajás sonidos, la app se conecta a nuestro servidor, alojado en <strong>Cloudflare</strong>. Para entregar los sonidos y evitar abusos, el servidor recibe:</p>
+<ul>
+<li>Tu dirección IP y un identificador al azar que la app crea al instalarse. No es el ID de publicidad y no está unido a tu nombre ni a tu correo.</li>
+<li>Una comprobación de <strong>Google Play Integrity</strong>, que confirma que la app y el dispositivo son auténticos.</li>
+<li>Si tenés Pro, el comprobante de compra de Google Play, para verificarlo con Google.</li>
+</ul>
+<p>Con esos datos llevamos contadores diarios de uso, que se borran a los pocos días. No sabemos qué tocás, y solo recibimos un concierto tuyo si vos lo compartís con un enlace (punto 7).</p>
+<p>Si usás la detección de secciones por la voz guía, la app baja una sola vez un archivo de reconocimiento de voz desde el sitio de Vosk (alphacephei.com), que recibe tu dirección IP como en cualquier descarga. El audio se analiza en tu teléfono y no se envía a ningún lado.</p>
+<h2 id="compartir">7. Compartir un concierto con enlace o QR (opcional)</h2>
+<p>Cuando creás un enlace, la app sube a nuestro servidor, alojado en Cloudflare, una copia de ese concierto:</p>
+<ul>
+<li><strong>Qué incluye</strong>: el nombre del concierto, los nombres y notas de los patches, y la configuración de canales, efectos, PADs y batería, con los nombres de los sonidos que usa.</li>
+<li><strong>Qué no incluye</strong>: los archivos de sonido, las letras, las partituras, las pistas de audio, tu nombre ni tu correo.</li>
+<li><strong>Quién lo puede ver</strong>: cualquier persona que tenga el enlace o el código QR. Compartilo solo con quien quieras que lo abra.</li>
+<li><strong>Cuánto dura</strong>: el enlace deja de funcionar a los 30 días y la copia se borra sola del servidor, como máximo un día después. Si querés borrarla antes, mandanos el enlace por la <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">comunidad de Telegram</a>, en un mensaje privado a un administrador.</li>
+</ul>
+<p>Junto con la copia se guarda un código irreversible creado a partir del identificador al azar de la instalación, para limitar cuántos enlaces se crean por día. Quien abre un enlace se conecta al mismo servidor, que recibe su dirección IP como en cualquier página web.</p>
+<h2 id="prueba">8. Compras y prueba gratis de Pro</h2>
+<p><strong>Stage Keys Live Pro</strong> es una compra única dentro de la app, procesada por <strong>Google Play</strong> (Google Play Billing). No recibimos ni guardamos los datos de tu tarjeta ni de tu medio de pago. La app solo recibe la confirmación de la compra y guarda en tu teléfono que tenés Pro, para activar sus funciones también sin conexión. Si usás la biblioteca en la nube, el comprobante se verifica como se explica en el punto 6.</p>
+<p><strong>Prueba gratis.</strong> Pro se puede probar gratis durante 10 minutos, una sola vez por equipo y por cuenta de Google. No se cobra nada ni se pide una tarjeta. Para que la prueba no se repita, al activarla nuestro servidor recibe:</p>
+<ul>
+<li>Un permiso de Google que solo sirve para saber qué cuenta elegiste. Con él le pedimos a Google el número interno de esa cuenta. El servidor no recibe tu nombre, tu correo, tu foto ni nada de tu Drive.</li>
+<li>Un código irreversible creado a partir del identificador que Android le da a la app en tu equipo, que se mantiene aunque la reinstales. No es el ID de publicidad.</li>
+<li>El identificador de instalación, tu dirección IP y la comprobación de Play Integrity del punto 6.</li>
+</ul>
+<p><strong>Qué guardamos</strong>: tres códigos irreversibles (de la cuenta, del equipo y de la instalación) con la hora de inicio y de fin de la prueba. A partir de ellos no se puede leer tu correo ni el número de tu cuenta. Los usamos solo para evitar que la prueba se repita, y por eso los conservamos mientras la prueba gratis exista.</p>
+<p>Cuando alguien activa una prueba, el desarrollador recibe un aviso por Telegram con el país aproximado (según la conexión) y la cantidad de pruebas activadas. Ese aviso no dice quién es la persona ni incluye su cuenta, su equipo ni su dirección IP.</p>
+<h2 id="permisos">9. Permisos de Android</h2>
+<ul>
+<li><strong>Internet y estado de red</strong>: inicio de sesión, respaldo en Drive, biblioteca de sonidos, enlaces compartidos, prueba de Pro y diagnóstico.</li>
+<li><strong>Servicio en primer plano y notificaciones</strong>: para que el sonido siga funcionando con la pantalla apagada o la app en segundo plano. La notificación muestra el nombre del concierto y del patch, también en la pantalla de bloqueo. Podés ocultarla desde los ajustes de notificaciones de Android.</li>
+<li><strong>No molestar (opcional)</strong>: si lo activás, la app prende No molestar al entrar al modo Interpretación y lo apaga al salir, con las reglas de llamadas y alarmas que tengas en Android. No lee tus notificaciones ni tus llamadas.</li>
+<li><strong>USB y MIDI</strong>: para conectar teclados, controladores e interfaces de audio.</li>
+<li><strong>Bluetooth (dispositivos cercanos)</strong>: solo para buscar y conectar teclados MIDI por Bluetooth, cuando vos lo pedís. La app recuerda en tu teléfono el teclado que conectaste, para volver a conectarlo.</li>
+<li><strong>Ubicación, solo en Android 11 o anterior</strong>: esas versiones de Android exigen este permiso para buscar dispositivos Bluetooth. La app no obtiene, guarda ni envía tu ubicación. En Android 12 o superior no lo pide.</li>
+</ul>
+<p>La app no usa el micrófono, la cámara ni tus contactos, y no obtiene la ubicación de tu teléfono.</p>
+<h2>10. Con quién se comparten datos</h2>
+<p>Con Google, como proveedor de los servicios mencionados (Firebase, Drive, Play), con <strong>Cloudflare</strong>, que aloja nuestro servidor, y con <strong>Telegram</strong> cuando vos nos escribís por ahí o nos mandás un informe de soporte. Los avisos de pruebas activadas del punto 8 también llegan por Telegram, sin datos que te identifiquen. Si compartís un concierto, lo ven las personas que tengan el enlace. No se venden ni se comparten con otros terceros.</p>
+<h2 id="borrar-cuenta">11. Cómo borrar tu cuenta y tus datos</h2>
+<p>Para pedir que borremos tu cuenta de Stage Keys Live y los datos asociados:</p>
+<ol>
+<li>Escribinos por la <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">comunidad de Telegram</a>, con el asunto "Borrar mi cuenta de Stage Keys Live".</li>
+<li>Indicá, en un mensaje privado a un administrador, el correo de Google con el que iniciaste sesión en la app.</li>
+<li>Te confirmamos cuando esté hecho, en un plazo máximo de 30 días.</li>
+</ol>
+<p><strong>Qué se borra:</strong> tu cuenta de Firebase Authentication (nombre, correo, foto e identificador de usuario), los informes de diagnóstico asociados que se puedan identificar y los conciertos compartidos cuyo enlace nos indiques.</p>
+<p><strong>Qué se conserva:</strong> si usaste la prueba gratis de Pro, los códigos irreversibles del punto 8, solo para que la prueba no se repita.</p>
+<p><strong>Qué borrás vos:</strong></p>
+<ul>
+<li>Los datos locales (conciertos, patches y SF2): se borran al desinstalar la app o desde Ajustes de Android → Apps → Stage Keys Live → Almacenamiento.</li>
+<li>Los respaldos en Google Drive: son archivos tuyos y se borran desde tu Drive.</li>
+<li>La compra de Pro queda registrada en tu cuenta de Google Play, que es de Google.</li>
+</ul>
+<h2>12. Menores</h2>
+<p>La app no está dirigida a menores de 13 años y no recopila datos de ellos a sabiendas.</p>
+<h2>13. Tus derechos</h2>
+<p>Podés pedir acceso, corrección o borrado de tus datos personales, u oponerte a su uso, según la ley de tu país (por ejemplo, la Ley 25.326 de Argentina, la Ley 1581 de Colombia o el RGPD europeo). Contacto: <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">comunidad de Telegram</a>.</p>
+<h2>14. Cambios</h2>
+<p>Si esta política cambia, actualizamos la fecha de arriba y lo avisamos en la comunidad de Telegram.</p>
 </main>
 </body>
 </html>

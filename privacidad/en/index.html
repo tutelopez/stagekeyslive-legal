@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage Keys Live data policy</title>
+<meta name="description" content="What data the Stage Keys Live app for Android uses, why, and how it is stored.">
+<style>
+:root{color-scheme:dark}
+body{margin:0;background:#0B0D14;color:#C9CDDC;font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 16px 64px}
+h1{color:#F2F4FA;font-size:2rem;line-height:1.2;margin:0 0 24px}
+h2{color:#F2F4FA;font-size:1.3rem;margin:36px 0 8px}
+a{color:#B3A3F8} strong{color:#F2F4FA}
+code{background:#12151F;border:1px solid #222840;border-radius:4px;padding:1px 5px;font-size:.9em}
+li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<p><a href="../">Español</a> · <strong>English</strong> · <a href="../pt/">Português</a></p>
+<h1>Stage Keys Live data policy</h1>
+<p><strong>Last updated:</strong> January 1, 2027</p>
+<p>This policy applies to the <strong>Stage Keys Live</strong> app for Android (package <code>com.tutelopezmusic.stagekeyslive</code>), developed by Mateo López (TuteLopez Music). If this translation and the <a href="../">Spanish version</a> ever differ, the Spanish version prevails.</p>
+<h2>1. Summary</h2>
+<ul>
+<li>Your concerts, patches and SF2 files are stored <strong>on your phone</strong>.</li>
+<li>If you sign in with Google and turn on backup, they are copied <strong>to your own Google Drive</strong>. We have no access to those files.</li>
+<li>If you share a concert with a link, a copy <strong>without sounds, lyrics, sheet music or tracks</strong> stays on our server for 30 days.</li>
+<li>If you try Pro for free, we keep one-way codes created from your Google account and your device so the trial can only be used once.</li>
+<li>We don't sell data, we don't show ads, and the app doesn't use the Android advertising ID.</li>
+</ul>
+<h2>2. Data stored on your device</h2>
+<ul>
+<li>Concerts, patches, mixes, MIDI mappings, audio settings and local backups.</li>
+<li>The sounds (SoundFonts and other formats), audio tracks, lyrics, sheet music and drum kits you import or write, the rhythms you record and your recordings.</li>
+<li>The name and type of the MIDI controllers and audio interfaces you connect, only to remember their settings.</li>
+</ul>
+<p>This data doesn't leave your phone unless you export, share or back it up, or you have Android backup turned on, which can store app data in your Google account. You manage that backup in your phone's settings.</p>
+<h2>3. Sign in with Google (optional)</h2>
+<p>If you sign in, we use Google's Firebase Authentication to get your name, email and profile picture. They are used to show your name in the app and for Drive backup.</p>
+<h2>4. Google Drive backup (optional)</h2>
+<p>The app uses the <code>drive.file</code> permission: it can only see and change the files it created in your Drive (your backed-up concerts, settings, SF2 files, lyrics, sheet music, drum kits and rhythms). It can't read the rest of your Drive. You can delete those files from Drive whenever you want.</p>
+<h2>5. Diagnostics and usage statistics</h2>
+<ul>
+<li><strong>Firebase Crashlytics</strong>: if the app closes because of an error, it sends a technical report (phone model, Android version, app version and the error). It doesn't include your concerts or your files.</li>
+<li><strong>Google Analytics for Firebase</strong>: usage statistics without your name or email (for example, how many people open the app and which screens they use) to improve it.</li>
+<li>Crashlytics and Analytics use a Firebase installation ID, which is not the advertising ID and is not used for ads. Advertising ID collection is turned off in the app.</li>
+<li><strong>Support</strong>: when you tap "Support" in the app, you can send a diagnostic report through Telegram. It is only sent if you send it.</li>
+</ul>
+<h2 id="biblioteca">6. Cloud sound library (optional)</h2>
+<p>If you open the library or download sounds, the app connects to our server, hosted on <strong>Cloudflare</strong>. To deliver the sounds and prevent abuse, the server receives:</p>
+<ul>
+<li>Your IP address and a random identifier the app creates when it is installed. It is not the advertising ID and it is not linked to your name or email.</li>
+<li>A <strong>Google Play Integrity</strong> check, which confirms that the app and the device are genuine.</li>
+<li>If you have Pro, your Google Play proof of purchase, to verify it with Google.</li>
+</ul>
+<p>We use this data to keep daily usage counters, which are deleted after a few days. We don't know what you play, and we only receive a concert of yours if you share it with a link (section 7).</p>
+<p>If you use section detection from the voice guide, the app downloads a speech recognition file once from the Vosk website (alphacephei.com), which receives your IP address as in any download. The audio is analyzed on your phone and is not sent anywhere.</p>
+<h2 id="compartir">7. Sharing a concert by link or QR code (optional)</h2>
+<p>When you create a link, the app uploads a copy of that concert to our server, hosted on Cloudflare:</p>
+<ul>
+<li><strong>What it includes</strong>: the concert name, the patch names and notes, and the channel, effect, PAD and drum settings, with the names of the sounds it uses.</li>
+<li><strong>What it doesn't include</strong>: sound files, lyrics, sheet music, audio tracks, your name or your email.</li>
+<li><strong>Who can see it</strong>: anyone who has the link or the QR code. Share it only with people you want to open it.</li>
+<li><strong>How long it lasts</strong>: the link stops working after 30 days and the copy is deleted from the server automatically, at most one day later. If you want it deleted sooner, send us the link through the <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">Telegram community</a>, in a private message to an administrator.</li>
+</ul>
+<p>A one-way code created from the random installation identifier is stored with the copy, to limit how many links are created per day. Anyone who opens a link connects to the same server, which receives their IP address as any web page does.</p>
+<h2 id="prueba">8. Purchases and free Pro trial</h2>
+<p><strong>Stage Keys Live Pro</strong> is a one-time in-app purchase processed by <strong>Google Play</strong> (Google Play Billing). We don't receive or store your card or payment details. The app only receives confirmation of the purchase and stores on your phone that you have Pro, so its features also work offline. If you use the cloud library, the proof of purchase is verified as explained in section 6.</p>
+<p><strong>Free trial.</strong> You can try Pro for free for 10 minutes, once per device and per Google account. Nothing is charged and no card is requested. To keep the trial from being repeated, when you start it our server receives:</p>
+<ul>
+<li>A Google permission that only tells us which account you chose. We use it to ask Google for that account's internal number. The server doesn't receive your name, email, picture or anything from your Drive.</li>
+<li>A one-way code created from the identifier Android gives the app on your device, which stays the same even if you reinstall it. It is not the advertising ID.</li>
+<li>The installation identifier, your IP address and the Play Integrity check described in section 6.</li>
+</ul>
+<p><strong>What we keep</strong>: three one-way codes (account, device and installation) with the trial's start and end time. Your email and account number can't be read from them. We use them only to keep the trial from being repeated, so we keep them for as long as the free trial exists.</p>
+<p>When someone starts a trial, the developer receives a Telegram notice with the approximate country (based on the connection) and the number of trials started. That notice doesn't say who the person is and doesn't include their account, device or IP address.</p>
+<h2 id="permisos">9. Android permissions</h2>
+<ul>
+<li><strong>Internet and network state</strong>: sign-in, Drive backup, sound library, shared links, Pro trial and diagnostics.</li>
+<li><strong>Foreground service and notifications</strong>: to keep the sound running with the screen off or the app in the background. The notification shows the concert and patch names, also on the lock screen. You can hide it in Android's notification settings.</li>
+<li><strong>Do Not Disturb (optional)</strong>: if you turn it on, the app turns Do Not Disturb on when you enter Performance mode and off when you leave, with your Android rules for calls and alarms. It doesn't read your notifications or calls.</li>
+<li><strong>USB and MIDI</strong>: to connect keyboards, controllers and audio interfaces.</li>
+<li><strong>Bluetooth (nearby devices)</strong>: only to find and connect Bluetooth MIDI keyboards, when you ask for it. The app remembers on your phone the keyboard you connected, to connect to it again.</li>
+<li><strong>Location, only on Android 11 or earlier</strong>: those Android versions require this permission to search for Bluetooth devices. The app doesn't obtain, store or send your location. On Android 12 or later it doesn't ask for it.</li>
+</ul>
+<p>The app doesn't use the microphone, the camera or your contacts, and it doesn't obtain your phone's location.</p>
+<h2>10. Who data is shared with</h2>
+<p>With Google, as the provider of the services mentioned (Firebase, Drive, Play), with <strong>Cloudflare</strong>, which hosts our server, and with <strong>Telegram</strong> when you write to us there or send us a support report. The trial notices in section 8 also arrive through Telegram, without data that identifies you. If you share a concert, the people who have the link can see it. Data is not sold or shared with other third parties.</p>
+<h2 id="borrar-cuenta">11. How to delete your account and your data</h2>
+<p>To ask us to delete your Stage Keys Live account and its associated data:</p>
+<ol>
+<li>Write to us through the <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">Telegram community</a>, with the subject "Delete my Stage Keys Live account".</li>
+<li>In a private message to an administrator, tell us the Google email you used to sign in to the app.</li>
+<li>We will confirm when it is done, within 30 days at most.</li>
+</ol>
+<p><strong>What is deleted:</strong> your Firebase Authentication account (name, email, picture and user identifier), any associated diagnostic reports that can be identified, and the shared concerts whose link you give us.</p>
+<p><strong>What is kept:</strong> if you used the free Pro trial, the one-way codes described in section 8, only to keep the trial from being repeated.</p>
+<p><strong>What you delete yourself:</strong></p>
+<ul>
+<li>Local data (concerts, patches and SF2 files): deleted when you uninstall the app or from Android Settings → Apps → Stage Keys Live → Storage.</li>
+<li>Google Drive backups: they are your files and you delete them from your Drive.</li>
+<li>The Pro purchase stays on record in your Google Play account, which belongs to Google.</li>
+</ul>
+<h2>12. Children</h2>
+<p>The app is not directed at children under 13 and doesn't knowingly collect data from them.</p>
+<h2>13. Your rights</h2>
+<p>You can ask to access, correct or delete your personal data, or object to its use, under the law of your country (for example, Argentina's Law 25.326, Colombia's Law 1581 or the European GDPR). Contact: <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">Telegram community</a>.</p>
+<h2>14. Changes</h2>
+<p>If this policy changes, we update the date above and announce it in the Telegram community.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de dados do Stage Keys Live</title>
+<meta name="description" content="Quais dados o app Stage Keys Live para Android usa, para quê e como são guardados.">
+<style>
+:root{color-scheme:dark}
+body{margin:0;background:#0B0D14;color:#C9CDDC;font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 16px 64px}
+h1{color:#F2F4FA;font-size:2rem;line-height:1.2;margin:0 0 24px}
+h2{color:#F2F4FA;font-size:1.3rem;margin:36px 0 8px}
+a{color:#B3A3F8} strong{color:#F2F4FA}
+code{background:#12151F;border:1px solid #222840;border-radius:4px;padding:1px 5px;font-size:.9em}
+li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<p><a href="../">Español</a> · <a href="../en/">English</a> · <strong>Português</strong></p>
+<h1>Política de tratamento de dados do Stage Keys Live</h1>
+<p><strong>Última atualização:</strong> 1º de janeiro de 2027</p>
+<p>Esta política se aplica ao aplicativo <strong>Stage Keys Live</strong> para Android (pacote <code>com.tutelopezmusic.stagekeyslive</code>), desenvolvido por Mateo López (TuteLopez Music). Se houver diferença entre esta tradução e a <a href="../">versão em espanhol</a>, vale a versão em espanhol.</p>
+<h2>1. Resumo</h2>
+<ul>
+<li>Seus repertórios, patches e arquivos SF2 ficam guardados <strong>no seu celular</strong>.</li>
+<li>Se você entrar com o Google e ativar o backup, eles são copiados <strong>para o seu próprio Google Drive</strong>. Nós não temos acesso a esses arquivos.</li>
+<li>Se você compartilhar um repertório com um link, uma cópia <strong>sem sons, letras, partituras nem faixas</strong> fica no nosso servidor por 30 dias.</li>
+<li>Se você testar o Pro de graça, guardamos códigos irreversíveis criados a partir da sua conta do Google e do seu aparelho para que o teste seja usado uma única vez.</li>
+<li>Não vendemos dados, não mostramos anúncios e o app não usa o ID de publicidade do Android.</li>
+</ul>
+<h2>2. Dados guardados no seu aparelho</h2>
+<ul>
+<li>Repertórios, patches, mixagens, mapeamentos MIDI, ajustes de áudio e backups locais.</li>
+<li>Os sons (SoundFonts e outros formatos), faixas de áudio, letras, partituras e kits de bateria que você importa ou escreve, os ritmos que você grava e as suas gravações.</li>
+<li>O nome e o tipo dos controladores MIDI e interfaces de áudio que você conecta, apenas para lembrar a configuração deles.</li>
+</ul>
+<p>Esses dados não saem do celular, a menos que você os exporte, compartilhe ou faça backup, ou que o backup do Android esteja ativado, que pode guardar dados do app na sua conta do Google. Esse backup é controlado nos ajustes do celular.</p>
+<h2>3. Login com o Google (opcional)</h2>
+<p>Se você entrar, usamos o Firebase Authentication do Google para obter seu nome, e-mail e foto de perfil. Eles são usados para mostrar seu nome no app e para o backup no Drive.</p>
+<h2>4. Backup no Google Drive (opcional)</h2>
+<p>O app usa a permissão <code>drive.file</code>: só pode ver e modificar os arquivos que ele mesmo criou no seu Drive (repertórios, configurações, SF2, letras, partituras, kits de bateria e ritmos do backup). Não pode ler o resto do seu Drive. Você pode apagar esses arquivos pelo Drive quando quiser.</p>
+<h2>5. Diagnóstico e estatísticas de uso</h2>
+<ul>
+<li><strong>Firebase Crashlytics</strong>: se o app fechar por um erro, envia um relatório técnico (modelo do celular, versão do Android, versão do app e o erro). Não inclui seus repertórios nem seus arquivos.</li>
+<li><strong>Google Analytics para Firebase</strong>: estatísticas de uso sem o seu nome nem o seu e-mail (por exemplo, quantas pessoas abrem o app e quais telas usam) para melhorá-lo.</li>
+<li>O Crashlytics e o Analytics usam um identificador de instalação do Firebase, que não é o ID de publicidade e não é usado para anúncios. A coleta do ID de publicidade está desativada no app.</li>
+<li><strong>Suporte</strong>: ao tocar em "Suporte" no app, você pode enviar um relatório de diagnóstico pelo Telegram. Ele só é enviado se você mandar.</li>
+</ul>
+<h2 id="biblioteca">6. Biblioteca de sons na nuvem (opcional)</h2>
+<p>Se você abrir a biblioteca ou baixar sons, o app se conecta ao nosso servidor, hospedado na <strong>Cloudflare</strong>. Para entregar os sons e evitar abusos, o servidor recebe:</p>
+<ul>
+<li>Seu endereço IP e um identificador aleatório que o app cria ao ser instalado. Não é o ID de publicidade e não está ligado ao seu nome nem ao seu e-mail.</li>
+<li>Uma verificação do <strong>Google Play Integrity</strong>, que confirma que o app e o aparelho são autênticos.</li>
+<li>Se você tem o Pro, o comprovante de compra do Google Play, para verificá-lo com o Google.</li>
+</ul>
+<p>Com esses dados mantemos contadores diários de uso, que são apagados em poucos dias. Não sabemos o que você toca e só recebemos um repertório seu se você o compartilhar com um link (item 7).</p>
+<p>Se você usar a detecção de seções pela voz guia, o app baixa uma única vez um arquivo de reconhecimento de voz do site do Vosk (alphacephei.com), que recebe seu endereço IP como em qualquer download. O áudio é analisado no seu celular e não é enviado a lugar nenhum.</p>
+<h2 id="compartir">7. Compartilhar um repertório com link ou QR code (opcional)</h2>
+<p>Quando você cria um link, o app envia ao nosso servidor, hospedado na Cloudflare, uma cópia desse repertório:</p>
+<ul>
+<li><strong>O que inclui</strong>: o nome do repertório, os nomes e notas dos patches e a configuração de canais, efeitos, PADs e bateria, com os nomes dos sons usados.</li>
+<li><strong>O que não inclui</strong>: os arquivos de som, as letras, as partituras, as faixas de áudio, seu nome nem seu e-mail.</li>
+<li><strong>Quem pode ver</strong>: qualquer pessoa que tenha o link ou o QR code. Compartilhe só com quem você quer que abra.</li>
+<li><strong>Quanto tempo dura</strong>: o link deixa de funcionar em 30 dias e a cópia é apagada do servidor automaticamente, no máximo um dia depois. Se quiser apagá-la antes, envie o link pela <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">comunidade do Telegram</a>, em mensagem privada a um administrador.</li>
+</ul>
+<p>Junto com a cópia fica guardado um código irreversível criado a partir do identificador aleatório da instalação, para limitar quantos links são criados por dia. Quem abre um link se conecta ao mesmo servidor, que recebe o endereço IP da pessoa como em qualquer página da web.</p>
+<h2 id="prueba">8. Compras e teste grátis do Pro</h2>
+<p>O <strong>Stage Keys Live Pro</strong> é uma compra única dentro do app, processada pelo <strong>Google Play</strong> (Google Play Billing). Não recebemos nem guardamos os dados do seu cartão ou meio de pagamento. O app só recebe a confirmação da compra e guarda no seu celular que você tem o Pro, para ativar as funções também sem conexão. Se você usar a biblioteca na nuvem, o comprovante é verificado como explicado no item 6.</p>
+<p><strong>Teste grátis.</strong> O Pro pode ser testado de graça por 10 minutos, uma única vez por aparelho e por conta do Google. Nada é cobrado e nenhum cartão é pedido. Para que o teste não se repita, ao ativá-lo o nosso servidor recebe:</p>
+<ul>
+<li>Uma permissão do Google que só serve para saber qual conta você escolheu. Com ela pedimos ao Google o número interno dessa conta. O servidor não recebe seu nome, seu e-mail, sua foto nem nada do seu Drive.</li>
+<li>Um código irreversível criado a partir do identificador que o Android dá ao app no seu aparelho, que se mantém mesmo se você reinstalar. Não é o ID de publicidade.</li>
+<li>O identificador da instalação, seu endereço IP e a verificação do Play Integrity do item 6.</li>
+</ul>
+<p><strong>O que guardamos</strong>: três códigos irreversíveis (da conta, do aparelho e da instalação) com a hora de início e de fim do teste. A partir deles não é possível ler seu e-mail nem o número da sua conta. Usamos esses códigos só para evitar que o teste se repita e, por isso, os mantemos enquanto o teste grátis existir.</p>
+<p>Quando alguém ativa um teste, o desenvolvedor recebe um aviso pelo Telegram com o país aproximado (segundo a conexão) e a quantidade de testes ativados. Esse aviso não diz quem é a pessoa nem inclui a conta, o aparelho ou o endereço IP dela.</p>
+<h2 id="permisos">9. Permissões do Android</h2>
+<ul>
+<li><strong>Internet e estado da rede</strong>: login, backup no Drive, biblioteca de sons, links compartilhados, teste do Pro e diagnóstico.</li>
+<li><strong>Serviço em primeiro plano e notificações</strong>: para que o som continue com a tela apagada ou o app em segundo plano. A notificação mostra o nome do repertório e do patch, também na tela de bloqueio. Você pode ocultá-la nos ajustes de notificações do Android.</li>
+<li><strong>Não perturbe (opcional)</strong>: se você ativar, o app liga o Não perturbe ao entrar no modo Performance e desliga ao sair, com as regras de chamadas e alarmes do seu Android. Ele não lê suas notificações nem suas chamadas.</li>
+<li><strong>USB e MIDI</strong>: para conectar teclados, controladores e interfaces de áudio.</li>
+<li><strong>Bluetooth (dispositivos próximos)</strong>: só para procurar e conectar teclados MIDI por Bluetooth, quando você pede. O app lembra no seu celular o teclado que você conectou, para conectá-lo de novo.</li>
+<li><strong>Localização, só no Android 11 ou anterior</strong>: essas versões do Android exigem essa permissão para procurar dispositivos Bluetooth. O app não obtém, guarda nem envia sua localização. No Android 12 ou superior ela não é pedida.</li>
+</ul>
+<p>O app não usa o microfone, a câmera nem seus contatos, e não obtém a localização do seu celular.</p>
+<h2>10. Com quem os dados são compartilhados</h2>
+<p>Com o Google, como fornecedor dos serviços mencionados (Firebase, Drive, Play), com a <strong>Cloudflare</strong>, que hospeda nosso servidor, e com o <strong>Telegram</strong> quando você nos escreve por lá ou envia um relatório de suporte. Os avisos de testes ativados do item 8 também chegam pelo Telegram, sem dados que identifiquem você. Se você compartilhar um repertório, as pessoas que tiverem o link poderão vê-lo. Os dados não são vendidos nem compartilhados com outros terceiros.</p>
+<h2 id="borrar-cuenta">11. Como apagar sua conta e seus dados</h2>
+<p>Para pedir que apaguemos sua conta do Stage Keys Live e os dados associados:</p>
+<ol>
+<li>Escreva para nós pela <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">comunidade do Telegram</a>, com o assunto "Apagar minha conta do Stage Keys Live".</li>
+<li>Em mensagem privada a um administrador, informe o e-mail do Google com que você entrou no app.</li>
+<li>Confirmamos quando estiver feito, em no máximo 30 dias.</li>
+</ol>
+<p><strong>O que é apagado:</strong> sua conta do Firebase Authentication (nome, e-mail, foto e identificador de usuário), os relatórios de diagnóstico associados que possam ser identificados e os repertórios compartilhados cujo link você nos informar.</p>
+<p><strong>O que é mantido:</strong> se você usou o teste grátis do Pro, os códigos irreversíveis do item 8, só para que o teste não se repita.</p>
+<p><strong>O que você mesmo apaga:</strong></p>
+<ul>
+<li>Os dados locais (repertórios, patches e SF2): são apagados ao desinstalar o app ou em Configurações do Android → Apps → Stage Keys Live → Armazenamento.</li>
+<li>Os backups no Google Drive: são arquivos seus e você os apaga pelo Drive.</li>
+<li>A compra do Pro fica registrada na sua conta do Google Play, que é do Google.</li>
+</ul>
+<h2>12. Menores</h2>
+<p>O app não é direcionado a menores de 13 anos e não coleta dados deles de forma consciente.</p>
+<h2>13. Seus direitos</h2>
+<p>Você pode pedir acesso, correção ou exclusão dos seus dados pessoais, ou se opor ao uso deles, segundo a lei do seu país (por exemplo, a LGPD no Brasil, a Lei 25.326 da Argentina, a Lei 1581 da Colômbia ou o RGPD europeu). Contato: <a href="https://t.me/StageKeysLiveComunity" target="_blank" rel="noopener noreferrer">comunidade do Telegram</a>.</p>
+<h2>14. Mudanças</h2>
+<p>Se esta política mudar, atualizamos a data acima e avisamos na comunidade do Telegram.</p>
+</main>
+</body>
+</html>
